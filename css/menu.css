@@ -1,0 +1,162 @@
+/* ===== MENÚ ===== */
+
+.menu-hero {
+  text-align: center;
+  padding: var(--espacio-lg) 0 var(--espacio-sm);
+  background: var(--crema-bloque);
+}
+
+.ticket {
+  background: var(--blanco);
+  border-radius: var(--radio);
+  max-width: 720px;
+  margin: 0 auto;
+  box-shadow: var(--sombra);
+  overflow: hidden;
+  border: 1.5px dashed var(--cafe-suave);
+}
+
+.ticket-encabezado {
+  background: var(--cafe);
+  color: var(--crema);
+  text-align: center;
+  padding: var(--espacio-md);
+}
+
+.ticket-encabezado .titulo-script {
+  color: var(--rosa);
+  font-size: 2.4rem;
+  display: block;
+}
+
+.ticket-encabezado .precio-base {
+  font-family: var(--font-ticket);
+  font-size: 1.1rem;
+  margin-top: 0.5rem;
+  color: var(--dorado);
+}
+
+.ticket-cuerpo {
+  padding: var(--espacio-md);
+}
+
+.ticket-nota {
+  font-family: var(--font-ticket);
+  font-size: 0.85rem;
+  text-align: center;
+  color: var(--cafe-suave);
+  margin-bottom: var(--espacio-md);
+  padding-bottom: var(--espacio-sm);
+  border-bottom: 1.5px dashed rgba(43,27,20,0.2);
+}
+
+.lista-ingredientes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem 1.5rem;
+  font-family: var(--font-ticket);
+  font-size: 0.95rem;
+}
+
+@media (max-width: 480px) {
+  .lista-ingredientes { grid-template-columns: 1fr; }
+}
+
+.lista-ingredientes li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px dotted rgba(43,27,20,0.18);
+  padding-bottom: 0.35rem;
+}
+
+.lista-ingredientes li.especial span:first-child {
+  display: inline-flex;
+  align-items: center;
+}
+
+.etiqueta-especial {
+  display: inline-block;
+  background: var(--rosa);
+  color: var(--cafe);
+  font-size: 0.65rem;
+  letter-spacing: 0.05em;
+  padding: 0.1rem 0.4rem;
+  border-radius: 6px;
+  margin-left: 0.4rem;
+  vertical-align: middle;
+}
+
+.ejemplos-precio {
+  margin-top: var(--espacio-md);
+  padding-top: var(--espacio-md);
+  border-top: 1.5px dashed rgba(43,27,20,0.2);
+}
+
+.ejemplos-precio h3 {
+  font-family: var(--font-titulo);
+  font-size: 1.1rem;
+  text-align: center;
+  margin-bottom: var(--espacio-sm);
+}
+
+.ejemplos-precio .ticket-total-ejemplo {
+  margin-top: var(--espacio-sm);
+}
+
+.ticket-total-ejemplo .renglon:first-child {
+  font-family: var(--font-titulo);
+  color: var(--cafe);
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+}
+
+.ticket-pie {
+  margin-top: var(--espacio-md);
+  text-align: center;
+}
+
+.ticket-total-ejemplo {
+  background: var(--crema-bloque);
+  border-radius: 12px;
+  padding: var(--espacio-sm);
+  margin-top: var(--espacio-md);
+  font-family: var(--font-ticket);
+  font-size: 0.9rem;
+}
+
+.ticket-total-ejemplo .renglon {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.3rem;
+}
+
+.ticket-total-ejemplo .renglon.total {
+  border-top: 1.5px dashed rgba(43,27,20,0.3);
+  margin-top: 0.5rem;
+  padding-top: 0.5rem;
+  font-weight: 700;
+  color: var(--cafe);
+}
+
+.metodos-pago {
+  text-align: center;
+  margin-top: var(--espacio-lg);
+}
+
+.metodos-pago-iconos {
+  display: flex;
+  justify-content: center;
+  gap: var(--espacio-md);
+  margin-top: var(--espacio-sm);
+  flex-wrap: wrap;
+}
+
+.metodo-pago {
+  font-family: var(--font-titulo);
+  font-size: 0.85rem;
+  background: var(--blanco);
+  padding: 0.6rem 1.1rem;
+  border-radius: 8px;
+  box-shadow: var(--sombra);
+}

@@ -1,0 +1,133 @@
+/* ===== HISTORIA ===== */
+
+.historia-hero {
+  padding: var(--espacio-lg) 0 var(--espacio-md);
+  text-align: center;
+  background: var(--crema-bloque);
+}
+
+.historia-hero .eyebrow { display: block; }
+
+.linea-tiempo {
+  position: relative;
+  margin: var(--espacio-lg) 0;
+}
+
+.linea-tiempo::before {
+  content: '';
+  position: absolute;
+  left: 24px;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: var(--rosa-suave);
+}
+
+@media (min-width: 769px) {
+  .linea-tiempo::before { left: 50%; }
+}
+
+.hito {
+  position: relative;
+  padding-left: 64px;
+  margin-bottom: var(--espacio-lg);
+}
+
+.hito::before {
+  content: '';
+  position: absolute;
+  left: 14px;
+  top: 6px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--rosa);
+  border: 4px solid var(--crema);
+  box-shadow: 0 0 0 3px var(--rosa-suave);
+}
+
+@media (min-width: 769px) {
+  .hito {
+    width: 46%;
+    padding-left: 0;
+    padding-right: var(--espacio-md);
+  }
+  .hito::before {
+    left: auto;
+    right: -34px;
+  }
+  .hito:nth-child(even) {
+    margin-left: 54%;
+    padding-right: 0;
+    padding-left: var(--espacio-md);
+  }
+  .hito:nth-child(even)::before {
+    right: auto;
+    left: -34px;
+  }
+}
+
+.hito .lugar {
+  font-family: var(--font-ticket);
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--turquesa);
+}
+
+.hito h3 { margin: 0.3rem 0 0.5rem; }
+
+.hito p { color: var(--cafe-suave); }
+
+.cita-arely {
+  background: var(--cafe);
+  color: var(--crema);
+  border-radius: var(--radio);
+  padding: var(--espacio-lg) var(--espacio-md);
+  text-align: center;
+  margin: var(--espacio-lg) 0;
+  position: relative;
+}
+
+.cita-arely p {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 3vw, 2.3rem);
+  color: var(--rosa);
+  max-width: 50ch;
+  margin: 0 auto var(--espacio-sm);
+  line-height: 1.2;
+}
+
+.cita-arely .firma {
+  font-family: var(--font-ticket);
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--dorado);
+}
+
+.glosario {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--espacio-md);
+}
+
+@media (max-width: 768px) {
+  .glosario { grid-template-columns: 1fr; }
+}
+
+.termino {
+  border-left: 3px solid var(--turquesa);
+  padding-left: var(--espacio-sm);
+}
+
+.termino dt {
+  font-family: var(--font-titulo);
+  font-size: 1.05rem;
+  margin-bottom: 0.3rem;
+}
+
+.termino dd {
+  color: var(--cafe-suave);
+  font-size: 0.95rem;
+}
